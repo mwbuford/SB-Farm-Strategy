@@ -4,7 +4,7 @@ Work from a summer 2026 farm strategy internship at a ~80-acre avocado, citrus, 
 
 The main deliverable is an **operations data pipeline**. Google Forms and Apps Script web apps feed one master Google Sheet. That sheet rolls the data up into metrics tabs and an **owner dashboard**. Alongside it: a Python avocado yield-forecast model, farm-visit research decks, and the supporting data.
 
-> **Confidential:** this repo contains the ranch's real grower statements and sales data. Keep the GitHub repo **private** unless the owner approves sharing.
+> **Data note:** this repo contains the ranch's real grower statements and sales data, shared publicly with the owner's permission.
 
 ## Example dashboard
 
